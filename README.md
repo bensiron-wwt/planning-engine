@@ -1,5 +1,7 @@
 # User request features
 
+Forked from Rich Johnson's planning-engine
+
 Custom Parameters:
 * Team Assignments – allocate routes based on number of teams
     * Auto-calculate number of teams needed
